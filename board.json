@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-02T09:23:24Z",
+  "as_of": "2026-12-03T11:54:10Z",
   "calls": [
     {
       "id": "2026-W35-XAUUSD",
@@ -257,15 +257,21 @@
         "rule": "close_above",
         "level": 161.0
       },
-      "last": 161.16726,
+      "last": 160.41435,
       "entered_zones": [
-        "E1"
+        "E1",
+        "E2"
       ],
       "events": [
         {
           "t": "2026-09-23T16:06:18Z",
           "e": "entered_E1",
           "price": 158.34494
+        },
+        {
+          "t": "2026-12-03T11:54:09Z",
+          "e": "entered_E2",
+          "price": 160.41904
         }
       ],
       "presenter": "Babar",
