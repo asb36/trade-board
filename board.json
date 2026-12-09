@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09T05:08:18Z",
+  "as_of": "2026-12-09T18:54:14Z",
   "calls": [
     {
       "id": "2026-W35-XAUUSD",
@@ -237,8 +237,8 @@
       "instrument": "USDJPY",
       "timeframe": "4H",
       "bias": "Short",
-      "status": "entered",
-      "verdict": null,
+      "status": "closed",
+      "verdict": "entered_failed",
       "zones": {
         "E1": [
           158.0,
@@ -257,7 +257,7 @@
         "rule": "close_above",
         "level": 161.0
       },
-      "last": 160.99519,
+      "last": 161.17103,
       "entered_zones": [
         "E1",
         "E2"
@@ -272,6 +272,11 @@
           "t": "2026-12-03T11:54:09Z",
           "e": "entered_E2",
           "price": 160.41904
+        },
+        {
+          "t": "2026-12-09T18:54:13Z",
+          "e": "invalidated",
+          "close": 161.17103
         }
       ],
       "presenter": "Babar",
